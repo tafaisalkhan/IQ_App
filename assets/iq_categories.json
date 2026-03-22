@@ -1,0 +1,126 @@
+{
+  "version": "1.0.0",
+  "domain": "iq_test",
+  "categories": [
+    {
+      "id": "math_reasoning",
+      "title": "Mathematical Reasoning",
+      "icon": "🔢",
+      "subtypes": [
+        { "id": "number_sequences", "title": "Number Sequences", "examples": ["next number", "missing number"] },
+        { "id": "arithmetic_word_problems", "title": "Arithmetic Word Problems", "examples": ["percentages", "time/work"] },
+        { "id": "algebraic_logic", "title": "Algebraic Logic", "examples": ["solve for x", "functions"] }
+      ]
+    },
+    {
+      "id": "verbal_intelligence",
+      "title": "Verbal Intelligence",
+      "icon": "🔤",
+      "subtypes": [
+        { "id": "vocabulary", "title": "Vocabulary", "examples": ["synonyms", "antonyms"] },
+        { "id": "analogies", "title": "Analogies", "examples": ["word relationships", "A:B :: C:?"] },
+        { "id": "reading_comprehension", "title": "Reading Comprehension", "examples": ["short passage", "inference question"] }
+      ]
+    },
+    {
+      "id": "logical_reasoning",
+      "title": "Logical Reasoning",
+      "icon": "🧮",
+      "subtypes": [
+        { "id": "deductive_logic", "title": "Deductive Logic", "examples": ["if-then rules", "valid conclusion"] },
+        { "id": "inductive_logic", "title": "Inductive Logic", "examples": ["infer the rule", "generalization"] },
+        { "id": "logic_puzzles", "title": "Logic Puzzles", "examples": ["seating arrangement", "truth/lie"] }
+      ]
+    },
+    {
+      "id": "pattern_recognition",
+      "title": "Pattern Recognition",
+      "icon": "🧩",
+      "subtypes": [
+        { "id": "visual_sequences", "title": "Visual Sequences", "examples": ["shape progression", "symbol progression"] },
+        { "id": "matrix_reasoning", "title": "Matrix Reasoning", "examples": ["2x2 grids", "3x3 Raven matrices"] },
+        { "id": "multi_rule_detection", "title": "Rule Detection", "examples": ["rotate + color", "count + position"] }
+      ]
+    },
+    {
+      "id": "spatial_reasoning",
+      "title": "Spatial Reasoning",
+      "icon": "🎨",
+      "subtypes": [
+        { "id": "mental_rotation", "title": "Mental Rotation", "examples": ["same object rotated", "mirror vs rotation"] },
+        { "id": "paper_folding", "title": "Paper Folding / Cutting", "examples": ["predict holes", "unfold pattern"] },
+        { "id": "three_d_visualization", "title": "3D Visualization", "examples": ["cube nets", "top/front/side views"] }
+      ]
+    },
+    {
+      "id": "working_memory",
+      "title": "Working Memory",
+      "icon": "🧠",
+      "subtypes": [
+        { "id": "digit_span", "title": "Digit Span", "examples": ["forward span", "backward span"] },
+        { "id": "spatial_memory", "title": "Spatial Memory", "examples": ["remember grid locations", "sequence of tiles"] },
+        { "id": "n_back", "title": "N-Back", "examples": ["1-back shapes", "2-back letters"] }
+      ]
+    },
+    {
+      "id": "processing_speed",
+      "title": "Processing Speed",
+      "icon": "⚡",
+      "subtypes": [
+        { "id": "symbol_search", "title": "Symbol Search", "examples": ["match target symbol", "find in row"] },
+        { "id": "rapid_comparison", "title": "Rapid Comparison", "examples": ["same/different", "odd one out"] },
+        { "id": "timed_calculations", "title": "Timed Calculations", "examples": ["fast arithmetic", "mental math"] }
+      ]
+    },
+    {
+      "id": "attention_to_detail",
+      "title": "Attention to Detail",
+      "icon": "🔍",
+      "subtypes": [
+        { "id": "spot_the_difference", "title": "Spot the Difference", "examples": ["image differences", "pattern differences"] },
+        { "id": "error_detection", "title": "Error Detection", "examples": ["typos", "wrong number in series"] },
+        { "id": "visual_scanning", "title": "Visual Scanning", "examples": ["find target among distractors", "letter search"] }
+      ]
+    },
+    {
+      "id": "data_interpretation",
+      "title": "Data Interpretation",
+      "icon": "📊",
+      "subtypes": [
+        { "id": "charts_and_graphs", "title": "Charts & Graphs", "examples": ["bar chart", "line chart"] },
+        { "id": "tables_and_schedules", "title": "Tables & Schedules", "examples": ["timetable", "lookup + compare"] },
+        { "id": "logic_from_data", "title": "Logic from Data", "examples": ["trend", "outlier/anomaly"] }
+      ]
+    },
+    {
+      "id": "creative_thinking",
+      "title": "Creative / Lateral Thinking",
+      "icon": "💡",
+      "subtypes": [
+        { "id": "riddles", "title": "Riddles", "examples": ["wordplay", "classic riddles"] },
+        { "id": "lateral_problems", "title": "Lateral Problems", "examples": ["non-obvious solution", "reframing"] },
+        { "id": "pattern_reframing", "title": "Pattern Reframing", "examples": ["alternative interpretation", "insight puzzle"] }
+      ]
+    },
+    {
+      "id": "general_knowledge",
+      "title": "General Knowledge",
+      "icon": "📝",
+      "subtypes": [
+        { "id": "science_and_nature", "title": "Science & Nature", "examples": ["basic physics", "biology facts"] },
+        { "id": "history_and_culture", "title": "History & Culture", "examples": ["events", "famous people"] },
+        { "id": "geography_and_world_facts", "title": "Geography & World Facts", "examples": ["capitals", "landmarks"] }
+      ]
+    },
+    {
+      "id": "emotional_intelligence",
+      "title": "Emotional Intelligence",
+      "icon": "🎯",
+      "subtypes": [
+        { "id": "emotion_recognition", "title": "Emotion Recognition", "examples": ["faces", "situations"] },
+        { "id": "best_response", "title": "Best Response", "examples": ["social judgment", "conflict handling"] },
+        { "id": "perspective_taking", "title": "Perspective Taking", "examples": ["empathy", "intent inference"] }
+      ]
+    }
+  ]
+}

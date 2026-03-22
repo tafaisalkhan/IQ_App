@@ -1,0 +1,1 @@
+/home/faisal/Documents/flutterIQ/build/app/intermediates/cxx/Debug/2r733l3n/obj/arm64-v8a

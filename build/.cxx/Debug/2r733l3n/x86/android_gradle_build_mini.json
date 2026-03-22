@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/home/faisal/snap/flutter/common/flutter/packages/flutter_tools/gradle/src/main/scripts/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/faisal/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/faisal/Documents/flutterIQ/build/.cxx/Debug/2r733l3n/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/faisal/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/faisal/Documents/flutterIQ/build/.cxx/Debug/2r733l3n/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
